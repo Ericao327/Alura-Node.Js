@@ -94,6 +94,4 @@ npm start
 - [ ] `postFavoritos` envia o ID no corpo da requisição, mas o controlador o lê de `req.params.id`
 - [ ] A página de favoritos ainda não busca os dados na API
 
-## 👤 Autor
 
-**Eric** · [@Ericao327](https://github.com/Ericao327)
