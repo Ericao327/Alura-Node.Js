@@ -42,6 +42,3 @@ O resultado é salvo em `resultados/resultado.txt`.
 - Middlewares, paginação e tratamento de erros
 - Integração entre React e uma API em Node.js
 
-## 👤 Autor
-
-Desenvolvido por [Eric](https://github.com/Ericao327).
